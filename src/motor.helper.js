@@ -1,0 +1,2 @@
+export const nombresPersonajes = [];
+export const url = "http://localhost:3000/personajes";

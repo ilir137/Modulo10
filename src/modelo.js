@@ -1,0 +1,1 @@
+export const fichasPersonajes = document.getElementById("fichasPersonajes");
